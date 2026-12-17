@@ -12,5 +12,12 @@
     "repoUrl": "https://github.com/hannahro15/classical-music-themed-escape-room",
     "description": "A free online escape room for classical music fans. Solve music theory puzzles in the escape rooms inspired by classical music.",
     "addedOn": "2026-12-12"
+  },
+  {
+    "id": 3,
+    "name": "Blackcoin Core (Quantum Quasar)",
+    "repoUrl": "https://github.com/Blackcoin-Dev/Blackcoin",
+    "description": "A C++ full node and wallet. Start with an offline Python test for the ML-DSA fixture generator or check its output on Windows. You can do both without a wallet or funds.",
+    "addedOn": "2026-12-17"
   }
 ]
